@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AchaFone — Inteligência Avançada em Casos de Infidelidade</title>
+  <meta name="description" content="A verdade que você suspeita, as provas que você precisa. Sigilo absoluto, tecnologia invisível e resultados irrefutáveis." />
+  <link rel="icon" href="Logo.png" type="image/png" />
+  <link rel="apple-touch-icon" href="Logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#020617" />
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '947900984518988');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=947900984518988&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+  <style>
+    :root {
+      --primary: #020617;
+      --secondary: #0f172a;
+      --accent: #25d366;
+      --gold: #b45309;
+      --gold-light: #f59e0b;
+      --danger: #ef4444;
+      --text-light: #f8fafc;
+      --text-muted: #94a3b8;
+      --white: #ffffff;
+      --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+      --glass: rgba(15, 23, 42, 0.8);
+      font-family: 'Montserrat', sans-serif;
+    }
+    * { box-sizing: border-box; scroll-behavior: smooth; margin: 0; padding: 0; }
+    body {
+      background: var(--primary);
+      color: var(--text-light);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    
+    /* Header */
+    header {
+      background: rgba(2, 6, 23, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      position: fixed; width: 100%; top: 0; z-index: 1000;
+      padding: 15px 0;
+    }
+    .nav-wrapper { display: flex; justify-content: space-between; align-items: center; }
+    .logo-link { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .logo-img { width: 45px; height: 45px; border-radius: 6px; filter: drop-shadow(0 0 8px rgba(180, 83, 9, 0.3)); }
+    .logo-link h1 { font-family: 'Cinzel', serif; font-size: 20px; color: var(--white); letter-spacing: 1px; }
+    
+    .nav-links { display: flex; gap: 24px; align-items: center; }
+    .nav-links a { text-decoration: none; color: var(--text-muted); font-size: 13px; font-weight: 600; text-transform: uppercase; transition: 0.3s; }
+    .nav-links a:hover { color: var(--gold-light); }
+    .nav-cta { background: var(--gold); color: white !important; padding: 10px 20px; border-radius: 4px; box-shadow: 0 4px 12px rgba(180, 83, 9, 0.4); }
+
+    /* Hero Section */
+    .hero {
+      padding: 180px 0 100px;
+      background: radial-gradient(circle at center, #1e293b 0%, #020617 100%);
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+    }
+    .hero::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+      background: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+      opacity: 0.1;
+    }
+    .hero-content { position: relative; z-index: 2; max-width: 900px; margin: 0 auto; }
+    .hero-badge {
+      display: inline-block;
+      border: 1px solid var(--gold);
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--gold-light);
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      background: rgba(180, 83, 9, 0.1);
+    }
+    .hero h2 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(32px, 5vw, 56px);
+      line-height: 1.1;
+      margin-bottom: 24px;
+      background: linear-gradient(to bottom, #fff, #94a3b8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p.lead {
+      font-size: clamp(16px, 2vw, 20px);
+      color: var(--text-muted);
+      margin-bottom: 40px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Buttons */
+    .btn-group { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      padding: 18px 36px;
+      border-radius: 4px;
+      font-weight: 800;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      font-size: 14px;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-wa { background: var(--accent); color: #020617; box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2); }
+    .btn-wa:hover { transform: translateY(-3px); box-shadow: 0 15px 30px rgba(37, 211, 102, 0.3); }
+    .btn-outline { border: 1px solid rgba(255,255,255,0.2); color: white; background: transparent; }
+    .btn-outline:hover { background: rgba(255,255,255,0.05); border-color: white; }
+
+    /* The Doubt Section (Psychological Trigger) */
+    .doubt-section { padding: 100px 0; background: #020617; border-top: 1px solid rgba(255,255,255,0.05); }
+    .section-header { text-align: center; margin-bottom: 60px; }
+    .section-header h3 { font-family: 'Cinzel', serif; font-size: 32px; margin-bottom: 16px; color: var(--gold-light); }
+    .section-header p { color: var(--text-muted); max-width: 600px; margin: 0 auto; }
+    
+    .suspicion-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    .suspicion-card {
+      background: var(--secondary);
+      padding: 40px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.05);
+      transition: 0.3s;
+    }
+    .suspicion-card:hover { border-color: var(--gold); background: #1e293b; }
+    .suspicion-card h4 { font-size: 18px; margin-bottom: 15px; color: var(--white); display: flex; align-items: center; gap: 10px; }
+    .suspicion-card h4::before { content: '×'; color: var(--danger); font-size: 24px; font-weight: 300; }
+    .suspicion-card p { font-size: 14px; color: var(--text-muted); }
+
+    /* Features Grid */
+    .features-dark { padding: 100px 0; background: #0f172a; }
+    .feature-item { text-align: left; padding: 30px; border-bottom: 1px solid rgba(255,255,255,0.05); display: flex; gap: 24px; align-items: center; }
+    .feature-icon { width: 60px; height: 60px; background: rgba(180, 83, 9, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--gold-light); }
+    .feature-text h5 { font-size: 20px; margin-bottom: 8px; color: var(--white); }
+    .feature-text p { font-size: 15px; color: var(--text-muted); }
+
+    /* Safety Code Refined */
+    .safety-banner {
+      background: linear-gradient(90deg, #1e293b, #020617);
+      padding: 60px 40px;
+      border-radius: 12px;
+      margin: 60px 0;
+      border: 1px solid var(--gold);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .safety-banner::after {
+      content: 'SECRET'; position: absolute; top: -20px; right: -20px; font-size: 80px; font-weight: 900; opacity: 0.03; color: white; transform: rotate(-15deg);
+    }
+    .code-grid {
+      display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 30px;
+    }
+    .code-btn {
+      background: rgba(255,255,255,0.05);
+      border: 1px dashed rgba(255,255,255,0.2);
+      padding: 15px 25px;
+      border-radius: 4px;
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+    .code-btn:hover { background: var(--gold); border-color: var(--gold); transform: translateY(-2px); }
+
+    /* Pricing */
+    .pricing-premium {
+      padding: 100px 0;
+      text-align: center;
+    }
+    .price-box {
+      max-width: 500px;
+      margin: 0 auto;
+      padding: 60px;
+      background: radial-gradient(circle at top right, #1e293b, #020617);
+      border-radius: 16px;
+      border: 1px solid var(--gold);
+      box-shadow: 0 40px 100px -20px rgba(0,0,0,0.5);
+    }
+    .price-amount { font-size: 72px; font-weight: 800; color: var(--white); line-height: 1; }
+    .price-amount span { font-size: 20px; color: var(--text-muted); font-weight: 400; }
+    .price-benefit { color: var(--accent); font-weight: 700; font-size: 18px; margin: 20px 0; }
+
+    /* Testimonials - Immersive Stories */
+    .stories { padding: 100px 0; background: #020617; }
+    .story-card {
+      background: rgba(255,255,255,0.02);
+      border-radius: 20px;
+      padding: 50px;
+      margin-bottom: 40px;
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+    .story-img { width: 120px; height: 120px; border-radius: 12px; object-fit: cover; border: 2px solid var(--gold); flex-shrink: 0; }
+    .story-content blockquote { font-style: italic; font-size: 18px; color: var(--text-light); margin-bottom: 20px; position: relative; }
+    .story-content cite { color: var(--gold-light); font-weight: 700; font-style: normal; }
+
+    /* Footer */
+    footer { padding: 80px 0 40px; background: #010409; border-top: 1px solid rgba(255,255,255,0.05); }
+    .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; margin-bottom: 60px; }
+    .footer-col h6 { font-family: 'Cinzel', serif; font-size: 16px; margin-bottom: 24px; color: var(--gold-light); }
+    .footer-col p { font-size: 14px; color: var(--text-muted); }
+    .footer-bottom { text-align: center; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 40px; font-size: 12px; color: var(--text-muted); }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hero { padding: 140px 0 60px; }
+      .story-card { flex-direction: column; text-align: center; padding: 30px; }
+      .price-box { padding: 30px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrapper">
+      <a href="#" class="logo-link">
+        <img src="Logo.png" alt="AchaFone" class="logo-img">
+        <h1>AchaFone</h1>
+      </a>
+      <nav class="nav-links">
+        <a href="#provas">A Escassez da Verdade</a>
+        <a href="#metodo">O Método</a>
+        <a href="#historias">Relatos Reais</a>
+        <a href="https://wa.me/5585997607190?text=Preciso de respostas. Quero iniciar o teste gratuito agora." class="nav-cta">Acessar Inteligência</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-badge">Acesso Restrito — Unidade de Inteligência Privada</div>
+        <h2>Sua intuição raramente falha. O que falta são as provas.</h2>
+        <p class="lead">A mentira tem um preço alto, mas a dúvida é o que realmente destrói você por dentro. Pare de se perguntar "e se?" e comece a agir com a clareza de quem possui a verdade em mãos.</p>
+        <div class="btn-group">
+          <a href="https://wa.me/5585997607190?text=Preciso de respostas. Quero iniciar o teste gratuito de 30 minutos." class="btn btn-wa">Iniciar Teste Grátis (30 min)</a>
+          <a href="#provas" class="btn btn-outline">Verificar Sinais de Alerta</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="doubt-section" id="provas">
+      <div class="container">
+        <div class="section-header">
+          <h3>Os Sinais que Você Não Pode Ignorar</h3>
+          <p>Se você se identifica com mais de dois destes comportamentos, você não está sendo paranoico(a). Você está sendo avisado(a).</p>
+        </div>
+        <div class="suspicion-grid">
+          <div class="suspicion-card">
+            <h4>O "Escudo" Digital</h4>
+            <p>O celular nunca sai de perto. Mudanças repentinas de senha, notificações ocultas e o aparelho sempre virado para baixo na mesa. O que está sendo escondido no silêncio das telas?</p>
+          </div>
+          <div class="suspicion-card">
+            <h4>A Nova Rotina de "Trabalho"</h4>
+            <p>Reuniões que surgem do nada, viagens de última hora ou "horas extras" constantes. A agenda mudou, mas o salário e os resultados continuam os mesmos. Onde esse tempo está sendo investido?</p>
+          </div>
+          <div class="suspicion-card">
+            <h4>Distanciamento Emocional</h4>
+            <p>Aquele olhar que antes era seu, agora parece perdido. O carinho tornou-se mecânico e as conversas, superficiais. A conexão foi cortada. Para onde ela foi transferida?</p>
+          </div>
+          <div class="suspicion-card">
+            <h4>Vaidade Inexplicável</h4>
+            <p>Um novo perfume, cuidados excessivos com a aparência que não existiam antes, ou uma nova ida à academia sem motivação aparente. Para quem ele(a) está se preparando?</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-dark" id="metodo">
+      <div class="container">
+        <div class="section-header">
+          <h3>Nossa Inteligência a Seu Serviço</h3>
+          <p>Não somos apenas investigadores. Somos a ferramenta definitiva para restaurar a sua paz de espírito através da verdade nua e crua.</p>
+        </div>
+        
+        <div class="feature-item">
+          <div class="feature-icon">🛡️</div>
+          <div class="feature-text">
+            <h5>Invisibilidade Absoluta</h5>
+            <p>Nossa tecnologia opera em camadas profundas, garantindo que o alvo nunca desconfie que está sendo monitorado. O sigilo é a nossa maior arma.</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">📸</div>
+          <div class="feature-text">
+            <h5>Provas com Validade Jurídica</h5>
+            <p>Fotos, vídeos e registros de localização com selo de integridade digital. Se precisar levar o caso à justiça, você terá um arsenal em mãos.</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">⚡</div>
+          <div class="feature-text">
+            <h5>Relatórios em Tempo Real</h5>
+            <p>Não espere semanas para saber o que aconteceu hoje. Receba atualizações discretas assim que os fatos ocorrerem.</p>
+          </div>
+        </div>
+
+        <div class="safety-banner">
+          <h3>Sua Segurança Começa Agora</h3>
+          <p>Sabemos que você pode estar acompanhado(a). Use um de nossos códigos abaixo para iniciar uma conversa no WhatsApp. Responderemos como um serviço comum, protegendo sua identidade.</p>
+          <div class="code-grid">
+            <a href="https://wa.me/5585997607190?text=Código: PIZZA. Gostaria de ver o cardápio." class="code-btn">🍕 CÓDIGO: PIZZA</a>
+            <a href="https://wa.me/5585997607190?text=Código: ENTREGA. Qual o status do meu pedido?" class="code-btn">📦 CÓDIGO: ENTREGA</a>
+            <a href="https://wa.me/5585997607190?text=Código: SUPORTE. Preciso de ajuda com o sistema." class="code-btn">🛠️ CÓDIGO: SUPORTE</a>
+            <a href="https://wa.me/5585997607190?text=Código: CONSULTA. Gostaria de agendar um horário." class="code-btn">🩺 CÓDIGO: CONSULTA</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing-premium">
+      <div class="container">
+        <div class="price-box">
+          <h3>A Verdade tem um Valor Justo</h3>
+          <p class="price-benefit">Inicie com 30 minutos de teste sem custo</p>
+          <div class="price-amount">R$ 89,90<span>/mês</span></div>
+          <p style="margin-top: 20px; color: var(--text-muted);">Assinatura recorrente com cancelamento instantâneo. Sem contratos, sem burocracia, apenas resultados.</p>
+          <a href="https://wa.me/5585997607190?text=Desejo iniciar meu teste gratuito de 30 minutos e garantir minha assinatura." class="btn btn-wa" style="display: block; margin-top: 30px;">Garantir Meu Acesso Agora</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stories" id="historias">
+      <div class="container">
+        <div class="section-header">
+          <h3>Relatos de Quem Decidiu Saber</h3>
+          <p style="font-size: 13px; margin-top: 15px; color: var(--gold-light); font-weight: 600;">
+            * Os clientes abaixo autorizaram o uso de seus relatos para feedback. Por motivos de segurança e discrição absoluta, nomes e localidades foram alterados.
+          </p>
+        </div>
+
+        <div class="story-card">
+          <div class="story-content">
+            <blockquote>"Eu sentia que algo estava errado há meses. Ele dizia que eu estava louca, que era coisa da minha cabeça. Em 15 minutos de monitoramento com a AchaFone, recebi a localização exata dele em um motel que eu nem sabia que existia. A dor da descoberta foi menor que o alívio de parar de ser enganada."</blockquote>
+            <cite>M.S., 34 anos — (Identidade Preservada)</cite>
+          </div>
+        </div>
+
+        <div class="story-card">
+          <div class="story-content">
+            <blockquote>"O que mais me impressionou foi a discrição. Usei o código da 'Pizza' para falar com eles enquanto ela estava na sala. Descobri que a 'viagem de negócios' era, na verdade, um final de semana com o ex. Hoje, com as provas em mãos, minha vida tomou um rumo muito melhor."</blockquote>
+            <cite>R.M., 42 anos — (Identidade Preservada)</cite>
+          </div>
+        </div>
+
+        <div class="story-card">
+          <div class="story-content">
+            <blockquote>"Eu não queria acreditar. Foram 10 anos de casamento. Mas as 'horas extras' no escritório se tornaram frequentes demais. A AchaFone me enviou um vídeo em menos de 2 horas: ele saindo com uma colega e indo direto para um hotel de bairro. O chão sumiu, mas a verdade me libertou de uma mentira que poderia durar outros 10 anos. O suporte emocional da equipe foi o que me manteve de pé."</blockquote>
+            <cite>J.L., 38 anos — (Identidade Preservada)</cite>
+          </div>
+        </div>
+
+        <div class="story-card">
+          <div class="story-content">
+            <blockquote>"Contratei o serviço por causa de uma desconfiança financeira, mas acabei descobrindo uma vida dupla completa. Minha esposa tinha um segundo celular e um apartamento alugado. As fotos da AchaFone foram irrefutáveis. Consegui proteger meus bens e, principalmente, a guarda dos meus filhos, provando que o ambiente em que ela os levava era totalmente impróprio."</blockquote>
+            <cite>F.R., 46 anos — (Identidade Preservada)</cite>
+          </div>
+        </div>
+
+        <div class="story-card">
+          <div class="story-content">
+            <blockquote>"O medo de ser descoberta era o que me impedia de investigar. Quando vi o sistema de códigos, me senti segura. Usei o de 'Consulta Médica'. Descobri que meu noivo ainda mantinha uma relação ativa com a ex-mulher. A AchaFone me poupou de cometer o maior erro da minha vida: casar com um homem que nunca me pertenceu por inteiro."</blockquote>
+            <cite>A.B., 29 anos — (Identidade Preservada)</cite>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h6>AchaFone</h6>
+          <p>Unidade de Inteligência Privada especializada em contrainteligência e monitoramento de alta complexidade.</p>
+        </div>
+        <div class="footer-col">
+          <h6>Controle</h6>
+          <p>Suporte 24/7 via Canais Criptografados<br>WhatsApp: +55 (85) 99760-7190</p>
+        </div>
+        <div class="footer-col">
+          <h6>Legalidade</h6>
+          <p>Operações em conformidade com a Lei Federal 13.432/2017. Garantimos o sigilo dos dados conforme a LGPD.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="ano"></span> AchaFone — Todos os direitos reservados. A reprodução de qualquer conteúdo desta página é proibida.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
